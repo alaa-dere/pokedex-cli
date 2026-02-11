@@ -1,0 +1,15 @@
+
+> project@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > Throwing a Pokeball at pidgey...
+pidgey was caught!
+Pokedex > Throwing a Pokeball at caterpie...
+caterpie escaped!
+Pokedex > Throwing a Pokeball at caterpie...
+(using cached data)
+caterpie was caught!
+Pokedex > Your Pokedex:
+ - pidgey
+ - caterpie
+Pokedex > 
